@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Quotation Manager for WooCommerce
 
 A WordPress plugin that lets a WooCommerce store collect quotation requests, save quotation records, and generate customer and internal PDF documents.
@@ -58,3 +59,6 @@ PDF generation uses Dompdf, included under `plugin/vendor/`. Dompdf and its depe
 ## Contributing
 
 Bug reports and pull requests are welcome. Please include WordPress, WooCommerce, and PHP versions when reporting a problem.
+=======
+# quotation-manager-for-woocommerce
+>>>>>>> 65020a73fd2232aa6516c21ae3eee9306075a3fb
