@@ -1,0 +1,13 @@
+{
+  "name": "community/quotation-manager-for-woocommerce",
+  "description": "WooCommerce quotation management and PDF generation",
+  "type": "wordpress-plugin",
+  "require": {
+    "dompdf/dompdf": "^3.1"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  },
+  "version": "1.0.0"
+}

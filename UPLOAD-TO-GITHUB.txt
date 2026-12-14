@@ -1,0 +1,17 @@
+GITHUB UPLOAD CHECKLIST
+
+1. Extract this ZIP.
+2. On GitHub, create a NEW empty public repository named:
+   quotation-manager-for-woocommerce
+   Do not initialize it with a README, license, or .gitignore because these are already included.
+3. Open the new repository and choose Add file > Upload files.
+4. Upload the CONTENTS of the extracted quotation-manager-github folder (including the hidden .github folder). Do not upload the outer folder as a nested folder.
+5. Commit the upload to the main branch.
+6. Open Releases > Draft a new release.
+7. Create tag v1.0.0, target main, title v1.0.0, then publish the release.
+8. GitHub Actions will build the WordPress-installable ZIP and attach it to the release. Check the Actions tab if it does not appear.
+
+IMPORTANT
+- GitHub cannot create a repository merely because a ZIP was uploaded. Creating the empty repository and the first commit are one-time manual steps.
+- The included GitHub Actions workflow automates packaging and attaching the installable ZIP after a release is published.
+- This plugin release uses an Indian 18% GST model and is not a universal multi-country tax engine. See README.md before using it for live quotations.
